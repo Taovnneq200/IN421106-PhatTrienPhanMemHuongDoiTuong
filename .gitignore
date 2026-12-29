@@ -1,0 +1,14 @@
+# Visual Studio & Rider
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# .NET build artifacts
+bin/
+obj/
+out/
+*.dll
+*.exe
+*.pdb
+*.cache
